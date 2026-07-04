@@ -1,0 +1,6 @@
+{
+  "name": "SculptAI",
+  "description": "Premium 3D AI body optimization app identifying muscle deficits and creating dynamic training & nutrition plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
